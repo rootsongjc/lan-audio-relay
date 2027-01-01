@@ -1,0 +1,24 @@
+<resources>
+    <color name="icon_background">#10383C</color>
+    <color name="screen_background">#EDF3F2</color>
+    <color name="surface">#FAFDFC</color>
+    <color name="surface_tint">#E1EFEC</color>
+    <color name="ink">#152B2D</color>
+    <color name="ink_secondary">#425C60</color>
+    <color name="stroke">#C6D8D6</color>
+    <color name="accent">#075C58</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="status_surface">#DCEDE9</color>
+    <color name="status_ink">#1B524D</color>
+    <color name="warning_surface">#F4EBD8</color>
+    <color name="warning_ink">#5F4517</color>
+    <style name="AudioTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/screen_background</item>
+        <item name="android:statusBarColor">@color/screen_background</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
