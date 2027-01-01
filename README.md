@@ -2,7 +2,15 @@
 
 [简体中文](README.zh-CN.md)
 
-LAN Audio Relay is a private Android test app that sends eligible media playback from one selected source to a compatible DLNA speaker on the same home Wi-Fi. It uses Android playback capture and DLNA AVTransport. The reference test setup used a Xiaomi Civi 5 Pro and JBL Bar 300. The app is independent of Apple and JBL.
+LAN Audio Relay is an Android test app that sends eligible media playback from one selected source to a compatible DLNA speaker on the same home Wi-Fi. It uses Android playback capture and DLNA AVTransport. The reference test setup used a Xiaomi Civi 5 Pro and JBL Bar 300. The app is independent of Apple and JBL.
+
+## Download v0.14
+
+**[Download the Android APK](https://github.com/rootsongjc/lan-audio-relay/releases/download/v0.14/jbl-wifi-audio-consent-debug.apk)** · [GitHub release page](https://github.com/rootsongjc/lan-audio-relay/releases/tag/v0.14) · [SHA256SUMS](https://github.com/rootsongjc/lan-audio-relay/releases/download/v0.14/SHA256SUMS)
+
+v0.14 is a prerelease for testing. The APK uses a debug/test signature. See [installation and checksum verification](#install-the-test-apk).
+
+The source code is publicly viewable. No open-source license is currently granted.
 
 ## Why I built it
 
@@ -12,7 +20,7 @@ I wanted to keep using Wi-Fi, especially when Bluetooth was already in use, and 
 
 ## Install the test APK
 
-The v0.14 baseline is package `local.jbl.wifiaudio`, version code 15, for Android 10 or later (target Android 15). The phone-verified APK is distributed separately from the source tree. At local review it is in the companion release folder. After approval, use the APK attached to the private v0.14 GitHub Release.
+The v0.14 baseline is package `local.jbl.wifiaudio`, version code 15, for Android 10 or later (target Android 15). The phone-verified APK is distributed as a GitHub release asset.
 
 Verify `jbl-wifi-audio-consent-debug.apk` before installing:
 
@@ -52,6 +60,6 @@ Turn **整屏授权** off to return to the ordinary consent flow. To return to 0
 
 ## Build and verify
 
-See [BUILD.md](BUILD.md) for pinned tools, unsigned build instructions and host regressions. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for dependency and rights information. The source license is pending the owner's decision.
+See [BUILD.md](BUILD.md) for pinned tools, unsigned build instructions and host regressions. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for dependency and rights information.
 
 [Android playback capture](https://developer.android.com/media/platform/av-capture) · [Android projection consent](https://developer.android.com/media/grow/media-projection#opt-out)

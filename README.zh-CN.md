@@ -2,7 +2,15 @@
 
 [English](README.md)
 
-LAN Audio Relay 是一款私用 Android 测试应用，可将所选来源中系统允许捕获的媒体播放声音传到同一家庭 Wi‑Fi 上兼容的 DLNA 音箱。应用使用 Android 播放捕获和 DLNA AVTransport。参考测试设备为小米 Civi 5 Pro 和 JBL Bar 300。应用与 Apple、JBL 无隶属或合作关系。
+LAN Audio Relay 是一款 Android 测试应用，可将所选来源中系统允许捕获的媒体播放声音传到同一家庭 Wi‑Fi 上兼容的 DLNA 音箱。应用使用 Android 播放捕获和 DLNA AVTransport。参考测试设备为小米 Civi 5 Pro 和 JBL Bar 300。应用与 Apple、JBL 无隶属或合作关系。
+
+## 下载 v0.14
+
+**[下载 Android APK](https://github.com/rootsongjc/lan-audio-relay/releases/download/v0.14/jbl-wifi-audio-consent-debug.apk)** · [GitHub 发布页](https://github.com/rootsongjc/lan-audio-relay/releases/tag/v0.14) · [SHA256SUMS 校验文件](https://github.com/rootsongjc/lan-audio-relay/releases/download/v0.14/SHA256SUMS)
+
+v0.14 是供测试的预发行版，APK 使用调试测试签名。请参阅 [安装和校验说明](#安装测试-apk)。
+
+源码可公开查看，目前未授予开源许可证。
 
 ## 开发初衷
 
@@ -12,7 +20,7 @@ LAN Audio Relay 是一款私用 Android 测试应用，可将所选来源中系�
 
 ## 安装测试 APK
 
-v0.14 的包名是 `local.jbl.wifiaudio`，版本代码为 15，支持 Android 10 及以上，目标版本为 Android 15。已通过真机验证的 APK 与源码分开存放。本地审阅时请使用旁边的 release 目录；批准发布后，请从私有 GitHub v0.14 Release 下载附件。
+v0.14 的包名是 `local.jbl.wifiaudio`，版本代码为 15，支持 Android 10 及以上，目标版本为 Android 15。已通过真机验证的 APK 通过 GitHub 发布附件提供。
 
 安装前校验 `jbl-wifi-audio-consent-debug.apk`：
 
@@ -52,6 +60,6 @@ APK 是可调试版本，使用原型的调试测试签名。原位更新需要�
 
 ## 构建和验证
 
-固定工具版本、无签名构建方式和主机回归见 [BUILD.md](BUILD.md)。依赖及权利说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。源码许可证待所有者决定。
+固定工具版本、无签名构建方式和主机回归见 [BUILD.md](BUILD.md)。依赖及权利说明见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 [Android 播放捕获](https://developer.android.com/media/platform/av-capture) · [Android 投影授权](https://developer.android.com/media/grow/media-projection#opt-out)
