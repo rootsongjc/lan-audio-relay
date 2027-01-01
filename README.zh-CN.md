@@ -10,7 +10,7 @@ LAN Audio Relay 是一款 Android 测试应用，可将所选来源中系统允�
 
 v0.14 是供测试的预发行版，APK 使用调试测试签名。请参阅 [安装和校验说明](#安装测试-apk)。
 
-源码可公开查看，目前未授予开源许可证。
+本项目源码采用 [Apache License 2.0](LICENSE) 许可。依赖项、素材和商标说明见 [第三方声明](THIRD_PARTY_NOTICES.md)。
 
 ## 开发初衷
 

@@ -10,7 +10,7 @@ LAN Audio Relay is an Android test app that sends eligible media playback from o
 
 v0.14 is a prerelease for testing. The APK uses a debug/test signature. See [installation and checksum verification](#install-the-test-apk).
 
-The source code is publicly viewable. No open-source license is currently granted.
+The project's source code is licensed under the [Apache License 2.0](LICENSE). See [Third-party notices](THIRD_PARTY_NOTICES.md) for dependency, asset, and trademark information.
 
 ## Why I built it
 
